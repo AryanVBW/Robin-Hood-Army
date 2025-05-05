@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Start an RHA City - Robin Hood Army</title>
+  
+  <!-- Favicon -->
+  <link rel="shortcut icon" type="image/x-icon" href="assets/RHALogo/RHALogoFinal.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/RHALogo/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/RHALogo/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/RHALogo/favicon-16x16.png">
+  
+  <!-- Meta Tags -->
+  <meta property="og:image" content="assets/RHALogo/RHALogoFinal.png" />
+  <meta property="og:title" content="Start an RHA City - Robin Hood Army" />
+  <meta property="og:url" content="DIY.html" />
+  <meta property="og:description" content="Learn how to start a Robin Hood Army chapter in your city and join our mission to beat hunger." />
+  <meta property="og:type" content="website" />
+  <meta name="description" content="Learn how to start a Robin Hood Army chapter in your city and join our mission to beat hunger." />
+  
+  <!-- Tailwind CSS -->
+  <link rel="stylesheet" href="css/tailwind-output.css">
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Alpine.js for Interactivity -->
+  <script src="https://unpkg.com/alpinejs@3.10.3/dist/cdn.min.js" defer></script>
+</head>
+<body class="font-sans text-gray-800 bg-white dark:bg-gray-900 dark:text-gray-100">
+  <!-- Header -->
+  <div id="header-container"></div>
+  
+  <!-- Hero Section -->
+  <section class="relative bg-gradient-to-br from-primary-700 to-primary-900 text-white py-16 md:py-24">
+    <!-- Background Pattern -->
+    <div class="absolute inset-0 opacity-10">
+      <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" preserveAspectRatio="none">
+        <defs>
+          <pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse">
+            <path d="M 10 0 L 0 0 0 10" fill="none" stroke="currentColor" stroke-width="0.5"/>
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#grid)" />
+      </svg>
+    </div>
+    
+    <div class="container-custom relative z-10">
+      <div class="max-w-3xl mx-auto text-center">
+        <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6">Start an RHA City</h1>
+        <p class="text-xl mb-8">
+          Bring the Robin Hood Army to your city and help us in our mission to beat hunger.
+        </p>
+      </div>
+    </div>
+    
+    <!-- Wave Divider -->
+    <div class="absolute bottom-0 left-0 right-0">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320" class="w-full h-auto">
+        <path fill="#ffffff" fill-opacity="1" d="M0,128L48,144C96,160,192,192,288,186.7C384,181,480,139,576,138.7C672,139,768,181,864,181.3C960,181,1056,139,1152,122.7C1248,107,1344,117,1392,122.7L1440,128L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+      </svg>
+    </div>
+  </section>
+  
+  <!-- Steps Section -->
+  <section class="py-16 md:py-24">
+    <div class="container-custom">
+      <div class="max-w-4xl mx-auto">
+        <h2 class="text-3xl md:text-4xl font-bold mb-12 text-center text-gray-900 dark:text-white">How to Start a Robin Hood Army Chapter</h2>
+        
+        <!-- Step 1 -->
+        <div class="flex flex-col md:flex-row items-start mb-16">
+          <div class="flex-shrink-0 bg-primary-100 dark:bg-primary-900 rounded-full p-4 mb-6 md:mb-0 md:mr-8">
+            <span class="flex items-center justify-center w-12 h-12 bg-primary-700 text-white rounded-full text-xl font-bold">1</span>
+          </div>
+          <div>
+            <h3 class="text-2xl font-bold mb-4 text-gray-900 dark:text-white">Understand the RHA Model</h3>
+            <p class="text-lg text-gray-600 dark:text-gray-300 mb-6">
+              The Robin Hood Army is a zero-funds organization that works to get surplus food from restaurants and the community to serve the less fortunate. Before starting a chapter, it's important to understand our core principles and model.
+            </p>
+            <div class="bg-gray-50 dark:bg-gray-800 rounded-2xl p-6">
+              <h4 class="font-semibold mb-3 text-gray-900 dark:text-white">Core Principles:</h4>
+              <ul class="list-disc pl-6 space-y-2 text-gray-600 dark:text-gray-300">
+                <li>Zero funds - We do not accept monetary donations</li>
+                <li>Volunteer-driven - Everyone contributes in their free time</li>
+                <li>Hyperlocal - Each city operates independently</li>
+                <li>Sustainable - Focus on long-term impact, not one-time distributions</li>
+                <li>Inclusive - Open to everyone regardless of background</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Step 2 -->
+        <div class="flex flex-col md:flex-row items-start mb-16">
+          <div class="flex-shrink-0 bg-primary-100 dark:bg-primary-900 rounded-full p-4 mb-6 md:mb-0 md:mr-8">
+            <span class="flex items-center justify-center w-12 h-12 bg-primary-700 text-white rounded-full text-xl font-bold">2</span>
+          </div>
+          <div>
+            <h3 class="text-2xl font-bold mb-4 text-gray-900 dark:text-white">Form Your Core Team</h3>
+            <p class="text-lg text-gray-600 dark:text-gray-300 mb-6">
+              Build a team of 3-5 dedicated individuals who share your passion for serving the community. These will be your co-founders who will help establish and grow the chapter.
+            </p>
+            <div class="bg-gray-50 dark:bg-gray-800 rounded-2xl p-6">
+              <h4 class="font-semibold mb-3 text-gray-900 dark:text-white">Ideal Team Roles:</h4>
+              <ul class="list-disc pl-6 space-y-2 text-gray-600 dark:text-gray-300">
+                <li>City Lead - Overall coordination and strategy</li>
+                <li>Food Sourcing Lead - Building relationships with restaurants and food donors</li>
+                <li>Operations Lead - Managing logistics of food collection and distribution</li>
+                <li>Volunteer Management Lead - Recruiting and organizing volunteers</li>
+                <li>Communications Lead - Social media, outreach, and documentation</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Step 3 -->
+        <div class="flex flex-col md:flex-row items-start mb-16">
+          <div class="flex-shrink-0 bg-primary-100 dark:bg-primary-900 rounded-full p-4 mb-6 md:mb-0 md:mr-8">
+            <span class="flex items-center justify-center w-12 h-12 bg-primary-700 text-white rounded-full text-xl font-bold">3</span>
+          </div>
+          <div>
+            <h3 class="text-2xl font-bold mb-4 text-gray-900 dark:text-white">Connect with RHA Headquarters</h3>
+            <p class="text-lg text-gray-600 dark:text-gray-300 mb-6">
+              Reach out to the Robin Hood Army headquarters to express your interest in starting a chapter. We'll provide guidance, resources, and connect you with nearby chapters for support.
+            </p>
+            <div class="card p-6">
+              <h4 class="font-semibold mb-3 text-gray-900 dark:text-white">Contact Information:</h4>
+              <p class="text-gray-600 dark:text-gray-300 mb-4">
+                Email us at <a href="mailto:contact@robinhoodarmy.com" class="text-primary-700 dark:text-primary-400 hover:underline">contact@robinhoodarmy.com</a> with the subject line "New City Chapter - [Your City Name]" and include:
+              </p>
+              <ul class="list-disc pl-6 space-y-2 text-gray-600 dark:text-gray-300">
+                <li>Your name and contact information</li>
+                <li>City and country where you want to start the chapter</li>
+                <li>Brief introduction of your core team</li>
+                <li>Why you want to start an RHA chapter</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Step 4 -->
+        <div class="flex flex-col md:flex-row items-start mb-16">
+          <div class="flex-shrink-0 bg-primary-100 dark:bg-primary-900 rounded-full p-4 mb-6 md:mb-0 md:mr-8">
+            <span class="flex items-center justify-center w-12 h-12 bg-primary-700 text-white rounded-full text-xl font-bold">4</span>
+          </div>
+          <div>
+            <h3 class="text-2xl font-bold mb-4 text-gray-900 dark:text-white">Plan Your First Drive</h3>
+            <p class="text-lg text-gray-600 dark:text-gray-300 mb-6">
+              Start small but think big. Plan your first food distribution drive with clear objectives, roles, and logistics.
+            </p>
+            <div class="bg-gray-50 dark:bg-gray-800 rounded-2xl p-6">
+              <h4 class="font-semibold mb-3 text-gray-900 dark:text-white">First Drive Checklist:</h4>
+              <ul class="list-disc pl-6 space-y-2 text-gray-600 dark:text-gray-300">
+                <li>Identify 1-2 food sources (restaurants, catering services, or home-cooked meals)</li>
+                <li>Scout a location with people in need (slum area, night shelter, etc.)</li>
+                <li>Recruit 5-10 volunteers for the first drive</li>
+                <li>Arrange for transportation to collect and distribute food</li>
+                <li>Prepare for food safety and hygiene protocols</li>
+                <li>Document the drive with photos and stories</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Step 5 -->
+        <div class="flex flex-col md:flex-row items-start">
+          <div class="flex-shrink-0 bg-primary-100 dark:bg-primary-900 rounded-full p-4 mb-6 md:mb-0 md:mr-8">
+            <span class="flex items-center justify-center w-12 h-12 bg-primary-700 text-white rounded-full text-xl font-bold">5</span>
+          </div>
+          <div>
+            <h3 class="text-2xl font-bold mb-4 text-gray-900 dark:text-white">Grow and Sustain</h3>
+            <p class="text-lg text-gray-600 dark:text-gray-300 mb-6">
+              After your first successful drive, focus on building consistency and scaling your impact. Create a regular schedule, expand your volunteer base, and develop partnerships with more food donors.
+            </p>
+            <div class="bg-gray-50 dark:bg-gray-800 rounded-2xl p-6">
+              <h4 class="font-semibold mb-3 text-gray-900 dark:text-white">Growth Strategies:</h4>
+              <ul class="list-disc pl-6 space-y-2 text-gray-600 dark:text-gray-300">
+                <li>Conduct weekly or bi-weekly food drives</li>
+                <li>Use social media to share your impact and recruit volunteers</li>
+                <li>Approach local businesses for food partnerships</li>
+                <li>Organize volunteer meetups and training sessions</li>
+                <li>Collaborate with other local NGOs and community organizations</li>
+                <li>Expand to other initiatives like education (Robin Hood Academy) or healthcare (We Care)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- FAQ Section -->
+  <section class="py-16 md:py-24 bg-gray-50 dark:bg-gray-800">
+    <div class="container-custom">
+      <div class="max-w-4xl mx-auto">
+        <h2 class="text-3xl md:text-4xl font-bold mb-12 text-center text-gray-900 dark:text-white">Frequently Asked Questions</h2>
+        
+        <div class="space-y-8">
+          <!-- FAQ Item 1 -->
+          <div class="bg-white dark:bg-gray-900 rounded-2xl shadow-soft p-6" x-data="{ open: false }">
+            <button class="flex justify-between items-center w-full text-left" @click="open = !open">
+              <h3 class="text-xl font-semibold text-gray-900 dark:text-white">Do I need any special qualifications to start an RHA chapter?</h3>
+              <svg class="w-6 h-6 text-primary-700 dark:text-primary-400 transform transition-transform duration-300" :class="{ 'rotate-180': open }" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+              </svg>
+            </button>
+            <div class="mt-4 text-gray-600 dark:text-gray-300" x-show="open" x-collapse>
+              <p>No special qualifications are required. The most important qualities are passion, commitment, and leadership skills. Anyone with a desire to serve their community and the ability to organize people can start an RHA chapter.</p>
+            </div>
+          </div>
+          
+          <!-- FAQ Item 2 -->
+          <div class="bg-white dark:bg-gray-900 rounded-2xl shadow-soft p-6" x-data="{ open: false }">
+            <button class="flex justify-between items-center w-full text-left" @click="open = !open">
+              <h3 class="text-xl font-semibold text-gray-900 dark:text-white">How much time commitment is required?</h3>
+              <svg class="w-6 h-6 text-primary-700 dark:text-primary-400 transform transition-transform duration-300" :class="{ 'rotate-180': open }" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+              </svg>
+            </button>
+            <div class="mt-4 text-gray-600 dark:text-gray-300" x-show="open" x-collapse>
+              <p>The Robin Hood Army operates on a volunteer model, where everyone contributes in their free time. As a city lead, you might need to dedicate 5-10 hours per week initially. As your team grows, the workload can be distributed more evenly.</p>
+            </div>
+          </div>
+          
+          <!-- FAQ Item 3 -->
+          <div class="bg-white dark:bg-gray-900 rounded-2xl shadow-soft p-6" x-data="{ open: false }">
+            <button class="flex justify-between items-center w-full text-left" @click="open = !open">
+              <h3 class="text-xl font-semibold text-gray-900 dark:text-white">How do I fund the operations if RHA doesn't accept monetary donations?</h3>
+              <svg class="w-6 h-6 text-primary-700 dark:text-primary-400 transform transition-transform duration-300" :class="{ 'rotate-180': open }" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+              </svg>
+            </button>
+            <div class="mt-4 text-gray-600 dark:text-gray-300" x-show="open" x-collapse>
+              <p>The RHA model is designed to operate without monetary transactions. Food is sourced as donations from restaurants and community members. Transportation is typically provided by volunteers using their own vehicles. Any minimal expenses are covered by the volunteers themselves as a form of contribution.</p>
+            </div>
+          </div>
+          
+          <!-- FAQ Item 4 -->
+          <div class="bg-white dark:bg-gray-900 rounded-2xl shadow-soft p-6" x-data="{ open: false }">
+            <button class="flex justify-between items-center w-full text-left" @click="open = !open">
+              <h3 class="text-xl font-semibold text-gray-900 dark:text-white">How do I approach restaurants for food donations?</h3>
+              <svg class="w-6 h-6 text-primary-700 dark:text-primary-400 transform transition-transform duration-300" :class="{ 'rotate-180': open }" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+              </svg>
+            </button>
+            <div class="mt-4 text-gray-600 dark:text-gray-300" x-show="open" x-collapse>
+              <p>When approaching restaurants, focus on the win-win aspect: they can reduce food waste while making a positive social impact. Start with personal connections or local restaurants. Explain the RHA model, emphasize food safety protocols, and show them examples of successful partnerships in other cities. The RHA headquarters can provide you with introduction letters and materials to help with this process.</p>
+            </div>
+          </div>
+          
+          <!-- FAQ Item 5 -->
+          <div class="bg-white dark:bg-gray-900 rounded-2xl shadow-soft p-6" x-data="{ open: false }">
+            <button class="flex justify-between items-center w-full text-left" @click="open = !open">
+              <h3 class="text-xl font-semibold text-gray-900 dark:text-white">What support will I receive from RHA headquarters?</h3>
+              <svg class="w-6 h-6 text-primary-700 dark:text-primary-400 transform transition-transform duration-300" :class="{ 'rotate-180': open }" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+              </svg>
+            </button>
+            <div class="mt-4 text-gray-600 dark:text-gray-300" x-show="open" x-collapse>
+              <p>RHA headquarters provides guidance, training materials, branding resources, and connects you with mentors from established chapters. You'll have access to our knowledge base, best practices, and regular check-ins with regional coordinators. You'll also be part of our global network of city leads who share experiences and support each other.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- CTA Section -->
+  <section class="py-16 md:py-24">
+    <div class="container-custom">
+      <div class="bg-primary-700 rounded-2xl shadow-medium overflow-hidden">
+        <div class="grid grid-cols-1 lg:grid-cols-2">
+          <div class="p-8 md:p-12 lg:p-16">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6 text-white">Ready to Make a Difference?</h2>
+            <p class="text-xl text-gray-100 mb-8">
+              Start your journey to bring the Robin Hood Army to your city today. Together, we can create a world where no one sleeps hungry.
+            </p>
+            <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+              <a href="mailto:contact@robinhoodarmy.com?subject=New City Chapter" class="btn bg-white text-primary-700 hover:bg-gray-100 focus:ring-white">
+                Contact Us to Get Started
+              </a>
+              <a href="join-now.html" class="btn border-2 border-white text-white hover:bg-white hover:text-primary-700 focus:ring-white">
+                Join as Volunteer
+              </a>
+            </div>
+          </div>
+          <div class="hidden lg:block relative">
+            <img src="assets/diy/team.jpg" alt="RHA Team" class="absolute inset-0 w-full h-full object-cover">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Footer -->
+  <div id="footer-container"></div>
+  
+  <!-- Main JavaScript -->
+  <script src="js/main.js"></script>
+  
+  <!-- Component Loader -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      // Load components
+      const components = [
+        { id: 'header-container', path: 'components/header.html' },
+        { id: 'footer-container', path: 'components/footer.html' }
+      ];
+      
+      components.forEach(component => {
+        fetch(component.path)
+          .then(response => response.text())
+          .then(html => {
+            document.getElementById(component.id).innerHTML = html;
+          })
+          .catch(error => console.error(`Error loading ${component.path}:`, error));
+      });
+    });
+  </script>
+</body>
+</html>

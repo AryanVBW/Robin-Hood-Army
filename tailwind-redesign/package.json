@@ -1,0 +1,17 @@
+{
+  "name": "robinhoodarmy-redesign",
+  "version": "1.0.0",
+  "description": "Modern redesign of Robin Hood Army website",
+  "main": "index.js",
+  "scripts": {
+    "build": "tailwindcss -i ./css/tailwind-input.css -o ./css/tailwind-output.css --watch"
+  },
+  "keywords": ["tailwind", "css", "redesign"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "tailwindcss": "^3.3.0",
+    "autoprefixer": "^10.4.14",
+    "postcss": "^8.4.21"
+  }
+}

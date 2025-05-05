@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Robin Hood Army - Serving Humanity, One Meal at a Time</title>
+  
+  <!-- Favicon -->
+  <link rel="shortcut icon" type="image/x-icon" href="../assets/RHALogo/RHALogoFinal.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/RHALogo/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/RHALogo/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../assets/RHALogo/favicon-16x16.png">
+  
+  <!-- Meta Tags -->
+  <meta property="og:image" content="../assets/RHALogo/RHALogoFinal.png" />
+  <meta property="og:title" content="Robin Hood Army - Serving Humanity, One Meal at a Time" />
+  <meta property="og:url" content="index.html" />
+  <meta property="og:description" content="A zero-fund, volunteer-driven nonprofit organization that donates food to the less fortunate by collecting surplus food from restaurants and communities." />
+  <meta property="og:type" content="website" />
+  <meta name="keywords" content="Robin Hood Army,robin hood army,RHA,India,ngo,NGO,india,poverty,hunger,food,excess,donate,donation,distribution,pakistan,organization,join,neel,ghose,colleges,surplus,waste,volunteer,help,society,anand,sinha,academy,mission,wastage" />
+  <meta name="description" content="A zero-fund, volunteer-driven nonprofit organization that donates food to the less fortunate by collecting surplus food from restaurants and communities." />
+  
+  <!-- Tailwind CSS -->
+  <link rel="stylesheet" href="css/tailwind-output.css">
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Swiper.js for Testimonials -->
+  <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+  <script src="https://unpkg.com/swiper/swiper-bundle.min.js" defer></script>
+  
+  <!-- Alpine.js for Interactivity -->
+  <script src="https://unpkg.com/alpinejs@3.10.3/dist/cdn.min.js" defer></script>
+</head>
+<body class="font-sans text-gray-800 bg-white dark:bg-gray-900 dark:text-gray-100">
+  <!-- Header -->
+  <div id="header-container"></div>
+  
+  <!-- Hero Section -->
+  <div id="hero-container"></div>
+  
+  <!-- Stats Section -->
+  <section class="py-16 bg-gray-50 dark:bg-gray-800">
+    <div class="container-custom">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+        <!-- Stat 1 -->
+        <div class="text-center">
+          <div class="text-4xl md:text-5xl font-bold text-primary-700 dark:text-primary-500 mb-2">
+            <span class="counter" id="mealCount">0</span>M+
+          </div>
+          <p class="text-gray-600 dark:text-gray-300">Meals Served</p>
+        </div>
+        
+        <!-- Stat 2 -->
+        <div class="text-center">
+          <div class="text-4xl md:text-5xl font-bold text-primary-700 dark:text-primary-500 mb-2">
+            <span class="counter" id="cityCount">0</span>+
+          </div>
+          <p class="text-gray-600 dark:text-gray-300">Cities Worldwide</p>
+        </div>
+        
+        <!-- Stat 3 -->
+        <div class="text-center">
+          <div class="text-4xl md:text-5xl font-bold text-primary-700 dark:text-primary-500 mb-2">
+            <span class="counter" id="volunteerCount">0</span>K+
+          </div>
+          <p class="text-gray-600 dark:text-gray-300">Volunteers</p>
+        </div>
+        
+        <!-- Stat 4 -->
+        <div class="text-center">
+          <div class="text-4xl md:text-5xl font-bold text-primary-700 dark:text-primary-500 mb-2">
+            <span class="counter" id="countryCount">0</span>+
+          </div>
+          <p class="text-gray-600 dark:text-gray-300">Countries</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- About Section -->
+  <section class="py-16 md:py-24">
+    <div class="container-custom">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <img src="../assets/about-image.jpg" alt="Robin Hood Army Volunteers" class="rounded-2xl shadow-medium w-full h-auto object-cover">
+        </div>
+        <div>
+          <h2 class="text-3xl md:text-4xl font-bold mb-6 text-gray-900 dark:text-white">Who We Are</h2>
+          <p class="text-lg text-gray-600 dark:text-gray-300 mb-6">
+            The Robin Hood Army is a zero-funds volunteer organization that works to get surplus food from restaurants and communities to the less fortunate sections of society in cities across the world.
+          </p>
+          <p class="text-lg text-gray-600 dark:text-gray-300 mb-6">
+            Our local chapters are run by friends and colleagues who hope to create a difference in their own unique way. The lesser fortunate sections of society we serve include homeless families, orphanages, night shelters, homes for the elderly, and patients from public hospitals.
+          </p>
+          <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+            <a href="faqs.html" class="btn-primary">Learn More</a>
+            <a href="join-now.html" class="btn-outline">Join Us</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Features Section -->
+  <div id="features-container"></div>
+  
+  <!-- Mission Section -->
+  <section class="py-16 md:py-24 bg-primary-700 text-white relative overflow-hidden">
+    <!-- Background Pattern -->
+    <div class="absolute inset-0 opacity-10">
+      <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" preserveAspectRatio="none">
+        <defs>
+          <pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse">
+            <path d="M 10 0 L 0 0 0 10" fill="none" stroke="currentColor" stroke-width="0.5"/>
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#grid)" />
+      </svg>
+    </div>
+    
+    <div class="container-custom relative z-10">
+      <div class="max-w-3xl mx-auto text-center">
+        <h2 class="text-3xl md:text-4xl font-bold mb-6">Our Mission</h2>
+        <p class="text-xl mb-8">
+          To beat hunger, one city at a time. We aim to build a world where no one sleeps hungry, and where every human has access to food, education, and basic healthcare.
+        </p>
+        <a href="mission75.html" class="btn bg-white text-primary-700 hover:bg-gray-100">
+          Learn About #Mission75
+        </a>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Testimonials Section -->
+  <div id="testimonials-container"></div>
+  
+  <!-- Media Coverage Section -->
+  <section class="py-16 md:py-24 bg-white dark:bg-gray-900">
+    <div class="container-custom">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <h2 class="text-3xl md:text-4xl font-bold mb-4 text-gray-900 dark:text-white">Media Coverage</h2>
+        <p class="text-lg text-gray-600 dark:text-gray-300">Our work has been featured in leading publications around the world.</p>
+      </div>
+      
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8">
+        <!-- Media Logo 1 -->
+        <a href="https://www.bbc.com/news/av/world-asia-36247502/robin-hood-army-feeds-pakistan-poor" target="_blank" class="flex items-center justify-center p-6 bg-white dark:bg-gray-800 rounded-2xl shadow-soft hover:shadow-medium transition-all duration-300">
+          <img src="../assets/bbc_portal_logo.png" alt="BBC" class="max-h-12 grayscale hover:grayscale-0 transition-all duration-300">
+        </a>
+        
+        <!-- Media Logo 2 -->
+        <a href="https://www.theguardian.com/global-development-professionals-network/2015/jun/02/the-robin-hood-army-fighting-food-waste-in-india-and-pakistan" target="_blank" class="flex items-center justify-center p-6 bg-white dark:bg-gray-800 rounded-2xl shadow-soft hover:shadow-medium transition-all duration-300">
+          <img src="../assets/The_Guardian.png" alt="The Guardian" class="max-h-12 grayscale hover:grayscale-0 transition-all duration-300">
+        </a>
+        
+        <!-- Media Logo 3 -->
+        <a href="https://www.aljazeera.com/indepth/inpictures/2016/06/pakistanis-indians-unite-feed-poor-160613091603566.html" target="_blank" class="flex items-center justify-center p-6 bg-white dark:bg-gray-800 rounded-2xl shadow-soft hover:shadow-medium transition-all duration-300">
+          <img src="../assets/csm-aljazeera-talkwalker.png" alt="Al Jazeera" class="max-h-12 grayscale hover:grayscale-0 transition-all duration-300">
+        </a>
+        
+        <!-- Media Logo 4 -->
+        <a href="https://www.dawn.com/news/1205518" target="_blank" class="flex items-center justify-center p-6 bg-white dark:bg-gray-800 rounded-2xl shadow-soft hover:shadow-medium transition-all duration-300">
+          <img src="../assets/dawnlogo.png" alt="Dawn News" class="max-h-12 grayscale hover:grayscale-0 transition-all duration-300">
+        </a>
+        
+        <!-- Media Logo 5 -->
+        <a href="https://www.buzzfeed.com/andreborges/a-group-of-twentysomethings-is-feeding-the-homeless-across-i" target="_blank" class="flex items-center justify-center p-6 bg-white dark:bg-gray-800 rounded-2xl shadow-soft hover:shadow-medium transition-all duration-300">
+          <img src="../assets/buzzfeed.png" alt="BuzzFeed" class="max-h-12 grayscale hover:grayscale-0 transition-all duration-300">
+        </a>
+        
+        <!-- Media Logo 6 -->
+        <a href="https://tribune.com.pk/story/941067/robin-hood-army-the-food-fighters/" target="_blank" class="flex items-center justify-center p-6 bg-white dark:bg-gray-800 rounded-2xl shadow-soft hover:shadow-medium transition-all duration-300">
+          <img src="../assets/the-tribune-india-logo.png" alt="Tribune" class="max-h-12 grayscale hover:grayscale-0 transition-all duration-300">
+        </a>
+      </div>
+    </div>
+  </section>
+  
+  <!-- CTA Section -->
+  <section class="py-16 md:py-24 bg-gray-50 dark:bg-gray-800">
+    <div class="container-custom">
+      <div class="bg-primary-700 rounded-2xl shadow-medium overflow-hidden">
+        <div class="grid grid-cols-1 lg:grid-cols-2">
+          <div class="p-8 md:p-12 lg:p-16">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6 text-white">Ready to Make a Difference?</h2>
+            <p class="text-xl text-gray-100 mb-8">
+              Join our army of volunteers and help us in our mission to beat hunger. Together, we can create a world where no one sleeps hungry.
+            </p>
+            <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+              <a href="join-now.html" class="btn bg-white text-primary-700 hover:bg-gray-100 focus:ring-white">
+                Join as Volunteer
+              </a>
+              <a href="sharefood.html" class="btn border-2 border-white text-white hover:bg-white hover:text-primary-700 focus:ring-white">
+                Share Food
+              </a>
+            </div>
+          </div>
+          <div class="hidden lg:block relative">
+            <img src="../assets/cta-image.jpg" alt="Volunteer" class="absolute inset-0 w-full h-full object-cover">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Contact Section -->
+  <div id="contact-container"></div>
+  
+  <!-- Footer -->
+  <div id="footer-container"></div>
+  
+  <!-- Main JavaScript -->
+  <script src="js/main.js"></script>
+  
+  <!-- Component Loader -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      // Load components
+      const components = [
+        { id: 'header-container', path: 'components/header.html' },
+        { id: 'hero-container', path: 'components/hero.html' },
+        { id: 'features-container', path: 'components/features.html' },
+        { id: 'testimonials-container', path: 'components/testimonials.html' },
+        { id: 'contact-container', path: 'components/contact.html' },
+        { id: 'footer-container', path: 'components/footer.html' }
+      ];
+      
+      components.forEach(component => {
+        fetch(component.path)
+          .then(response => response.text())
+          .then(html => {
+            document.getElementById(component.id).innerHTML = html;
+            
+            // Re-initialize scripts if needed
+            if (component.id === 'testimonials-container') {
+              if (typeof Swiper !== 'undefined') {
+                new Swiper('.testimonial-slider .swiper-container', {
+                  slidesPerView: 1,
+                  spaceBetween: 30,
+                  loop: true,
+                  autoplay: {
+                    delay: 5000,
+                    disableOnInteraction: false,
+                  },
+                  navigation: {
+                    nextEl: '.testimonial-next',
+                    prevEl: '.testimonial-prev',
+                  },
+                  breakpoints: {
+                    640: {
+                      slidesPerView: 1,
+                    },
+                    768: {
+                      slidesPerView: 2,
+                    },
+                    1024: {
+                      slidesPerView: 3,
+                    },
+                  },
+                });
+              }
+            }
+          })
+          .catch(error => console.error(`Error loading ${component.path}:`, error));
+      });
+      
+      // Initialize counters
+      setTimeout(() => {
+        document.getElementById('mealCount').textContent = '40';
+        document.getElementById('cityCount').textContent = '269';
+        document.getElementById('volunteerCount').textContent = '100';
+        document.getElementById('countryCount').textContent = '14';
+      }, 500);
+    });
+  </script>
+</body>
+</html>
